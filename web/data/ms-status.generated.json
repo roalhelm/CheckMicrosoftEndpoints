@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T22:05:08.371Z",
+  "checkedAt": "2026-12-08T07:35:16.464Z",
   "statusPage": "https://status.cloud.microsoft",
   "sources": [
     {
@@ -28,15 +28,5 @@
       "error": null
     }
   ],
-  "incidents": [
-    {
-      "source": "m365Consumer",
-      "service": "Microsoft Copilot",
-      "status": "Service degradation",
-      "severity": "degraded",
-      "title": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-      "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: Our service health monitoring alerted us to an increase in failures when users prompt Microsoft Copilot regarding local files. We've identified a recent service change that's causing impact and we're reversing this change ...",
-      "updatedAt": null
-    }
-  ]
+  "incidents": []
 }
