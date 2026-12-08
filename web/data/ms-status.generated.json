@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T07:35:16.464Z",
+  "checkedAt": "2026-12-08T19:43:28.678Z",
   "statusPage": "https://status.cloud.microsoft",
   "sources": [
     {
@@ -28,5 +28,15 @@
       "error": null
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "source": "m365Consumer",
+      "service": "Outlook.com",
+      "status": "Service degradation",
+      "severity": "degraded",
+      "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+      "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: Our service monitors alerted us to impact to a subset of users who may be unable to send messages to intended recipients in Outlook.com. We're reviewing service telemetry to isolate ...",
+      "updatedAt": null
+    }
+  ]
 }
