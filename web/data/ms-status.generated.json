@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T04:21:12.711Z",
+  "checkedAt": "2026-12-14T21:12:36.321Z",
   "statusPage": "https://status.cloud.microsoft",
   "sources": [
     {
@@ -28,15 +28,5 @@
       "error": null
     }
   ],
-  "incidents": [
-    {
-      "source": "azure",
-      "service": "Azure",
-      "status": "Service degradation",
-      "severity": "degraded",
-      "title": "Azure: Service degradation",
-      "summary": "Current Status Over 99.99% of impacted VMs reported as recovered. Azure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from storage-related errors, although some database availability issues remain under investigation. Other dependent services are also ...",
-      "updatedAt": "2026-12-14T04:18:18.9379362+00:00"
-    }
-  ]
+  "incidents": []
 }
